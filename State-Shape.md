@@ -8,7 +8,7 @@
 | ``date``         | date       | required: true, default: now               |
 
 
-## ``Tweet``
+## ``Tweets/Searches``
 | column name      | data type  | details                   |
 |------------------|------------|---------------------------|
 | ``id``           | integer    | required: true, primary key     |
@@ -16,7 +16,7 @@
 | ``hashtag``| string     | required: true,         |
 | ``date``         | date       | required: true, default: now               |
 
-## ``Sentiment``
+## ``Sentiments``
 | column name      | data type  | details                   |
 |------------------|------------|---------------------------|
 | ``hashtag``      | string    | required: true, primary key |
